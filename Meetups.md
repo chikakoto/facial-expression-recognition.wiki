@@ -6,16 +6,16 @@ Rabiul: I’ve successfully executed my deep learning model in google colab, how
 this. Also, spend some time understanding the deep learning model end to end
 Ivan: successfully installed TensorFlow locally ([link1](https://www.youtube.com/watch?v=4nY5lDBXdOg), [link2](https://developer.apple.com/metal/tensorflow-plugin/)). Achieved 63-65% validation accuracy with 60 epochs on a full dataset.
 
-> * Next Steps: 
-> Finalize data preprocessing
-> Data cleaning
-> Normalization
-> Export to CSV for ease of use in the future
-> Implement GridSearchCV on SVM, KNN, and  Random Forest
-> Convolutional Neural Network with TensorFlow
-> Experiment with image transformation/augmentation steps
-> Experiment with different model parameters
-> Test a larger number of epochs during a model fit
+* Next Steps: 
+1. Finalize data preprocessing
+2. Data cleaning
+3. Normalization
+4. Export to CSV for ease of use in the future
+5. Implement GridSearchCV on SVM, KNN, and  Random Forest
+6. Convolutional Neural Network with TensorFlow
+7. Experiment with image transformation/augmentation steps
+8. Experiment with different model parameters
+9. Test a larger number of epochs during a model fit
 
 
 04/30/2022
