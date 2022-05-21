@@ -2,10 +2,8 @@
 * Status of each member
 
 Chikako: was able to run an Tensorflow example with test dataset
-
 Rabiul: I’ve successfully executed my deep learning model in google colab, however my model is  overfitting. I need to do more research on 
 this. Also spend some time understanding deep learning model end to end
-
 Ivan: successfully installed TensorFlow locally ([link1](https://www.youtube.com/watch?v=4nY5lDBXdOg), [link2](https://developer.apple.com/metal/tensorflow-plugin/)). Achieved 63-65% validation accuracy with 60 epochs on a full dataset.
 
 * Next Steps: 
