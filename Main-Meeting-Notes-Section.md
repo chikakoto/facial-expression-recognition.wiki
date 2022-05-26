@@ -1,4 +1,4 @@
-## Daily status meetings 05/23/2022 - 05/25/2022
+## Daily status meetings 05/23 - 05/25/2022
 
 
 
