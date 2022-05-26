@@ -1,3 +1,13 @@
+## 05/23/2022 - 05/25/2022
+### Daily status meetings
+
+
+## 05/21/2022
+### Final report
+The team started writing the paper <br>
+Chikako created an outline of the final report and assigned individual responsibilities<br>
+Also outlined individual next steps necessary to be completed <br>
+
 ## 05/17/2022
 ### Meeting after the presentation for final report
 
